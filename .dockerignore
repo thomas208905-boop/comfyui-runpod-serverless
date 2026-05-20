@@ -1,0 +1,12 @@
+.git
+.github
+__pycache__
+*.pyc
+.env
+.env.*
+README.md
+*.log
+models
+output
+input
+temp

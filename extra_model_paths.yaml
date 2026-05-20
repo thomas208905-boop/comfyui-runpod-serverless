@@ -1,0 +1,24 @@
+runpod_volume:
+  base_path: /runpod-volume/models
+
+  checkpoints: checkpoints
+  clip: clip
+  clip_vision: clip_vision
+  configs: configs
+  controlnet: controlnet
+  embeddings: embeddings
+  loras: loras
+  upscale_models: upscale_models
+  vae: vae
+  unet: unet
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  gligen: gligen
+  hypernetworks: hypernetworks
+  photomaker: photomaker
+  style_models: style_models
+  ipadapter: ipadapter
+  insightface: insightface
+  inpaint: inpaint
+  animatediff_models: animatediff_models
+  animatediff_motion_lora: animatediff_motion_lora
